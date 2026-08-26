@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://ddtw6xqbwemwq"]
+
+[ext_resource type="Script" uid="uid://duniy1eqjw6ka" path="res://code/testScript.cs" id="1_wtcfe"]
+[ext_resource type="Texture2D" uid="uid://bhy6b2n1ceq8k" path="res://assets/images/makima-removebg-preview.png" id="2_wosw1"]
+
+[node name="Node2D" type="Node2D" unique_id=2130588368]
+script = ExtResource("1_wtcfe")
+
+[node name="MakimaRemovebgPreview" type="Sprite2D" parent="." unique_id=643980739]
+position = Vector2(558, 324)
+scale = Vector2(1.5406947, 1.5406947)
+texture = ExtResource("2_wosw1")

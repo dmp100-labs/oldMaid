@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://y6cmwxkipkw8"]
+
+[node name="MainTitle" type="Control" unique_id=1901401176]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Background" type="TextureRect" parent="." unique_id=81802115]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="TitleLogo" type="Label" parent="." unique_id=992039494]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
+
+[node name="MenuButtons" type="VBoxContainer" parent="." unique_id=612597320]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Start" type="Button" parent="MenuButtons" unique_id=615602821]
+layout_mode = 2
+
+[node name="Quit" type="Button" parent="MenuButtons" unique_id=798658142]
+layout_mode = 2
