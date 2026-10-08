@@ -2,11 +2,54 @@
 
 [ext_resource type="Script" uid="uid://duniy1eqjw6ka" path="res://code/testScript.cs" id="1_wtcfe"]
 [ext_resource type="Texture2D" uid="uid://bhy6b2n1ceq8k" path="res://assets/images/makima-removebg-preview.png" id="2_wosw1"]
+[ext_resource type="Script" uid="uid://b1ppkx23to3dr" path="res://code/inGame.gd" id="3_gd4p1"]
 
 [node name="Node2D" type="Node2D" unique_id=2130588368]
+position = Vector2(-1, 0)
 script = ExtResource("1_wtcfe")
 
 [node name="MakimaRemovebgPreview" type="Sprite2D" parent="." unique_id=643980739]
 position = Vector2(558, 324)
 scale = Vector2(1.5406947, 1.5406947)
 texture = ExtResource("2_wosw1")
+
+[node name="Btns" type="Control" parent="." unique_id=220217955]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 5.0
+offset_top = 3.0
+offset_right = 1159.0
+offset_bottom = 644.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("3_gd4p1")
+
+[node name="StartBtn" type="Button" parent="Btns" unique_id=1910689609]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -522.0
+offset_top = 239.0
+offset_right = -196.0
+offset_bottom = 299.0
+grow_horizontal = 2
+size_flags_horizontal = 4
+text = "Start"
+
+[node name="QuitBtn" type="Button" parent="Btns" unique_id=655939912]
+layout_mode = 1
+anchors_preset = -1
+anchor_top = 0.16
+anchor_right = 0.928
+anchor_bottom = 0.19
+offset_left = 756.0
+offset_top = 137.44
+offset_right = -37.911987
+offset_bottom = 180.20999
+grow_vertical = 0
+text = "Quit
+"
